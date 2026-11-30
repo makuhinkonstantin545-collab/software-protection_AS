@@ -10,16 +10,13 @@
 
 ### 1. Сбор метрик
 Сервис успешно добавлен в Prometheus Targets.
-![Prometheus Targets](screenshots/1_prometheus.png)
+
 
 ### 2. Дашборд
 Настроен дашборд для корреляции ошибок 5xx и логов.
-![Grafana Dashboard](screenshots/2_dashboard.png)
 
 ### 3. Алертинг
 Настроено оповещение в Telegram при спайке ERROR-логов.
-![Alert Firing](screenshots/3_alert.png)
-![Telegram](screenshots/4_telegram.png)
 
 ## 🚀 Структура проекта
 *    — исходный код микросервиса.
